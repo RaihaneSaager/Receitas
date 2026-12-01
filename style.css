@@ -52,6 +52,19 @@ h1, h2 {
   line-height: 150%;
 }
 
-ul {
+ul {   
   padding-left: 24px;
+}
+
+footer {
+  color: #291B1A;
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
+footer img {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
 }
